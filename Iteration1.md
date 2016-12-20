@@ -1,5 +1,7 @@
 December 20, 2016
 
+Iteration - 9 days
+
 To do:
 1. Dockerfile for app
 2. Gradle
