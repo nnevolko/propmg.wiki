@@ -13,3 +13,9 @@ To do:
 7. Continuous Integration (Travis CI)
 8. Static Analysis
 9. Code Coverage
+
+
+Notes:
+> how to tie issues with commits
+https://help.github.com/articles/closing-issues-via-commit-messages/
+Example:   Fixes #45
